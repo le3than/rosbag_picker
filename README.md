@@ -3,6 +3,37 @@
 터미널에서 ROS 2 토픽을 골라 `ros2 bag record`를 실행하는 curses 도구입니다.
 파일 하나(`rosbag_picker.py`)이고 Python 표준 라이브러리만 씁니다.
 
+![토픽 선택 화면](images/main.png)
+
+## 주요 기능
+
+### 대역폭 측정 (`m`)
+선택한 토픽을 3초간 구독해 Hz와 초당 바이트를 색으로 구분해 보여 줍니다.
+
+![측정 결과](images/measure.png)
+
+### 녹화 전 확인 (`Enter`)
+저장 경로, 최종 명령, 시간당 예상 용량, 남은 디스크 공간을 확인하고 시작합니다.
+
+![확인 화면](images/confirm.png)
+
+### 이력과 프리셋 (`h`, `p`)
+녹화한 조합이 이력에 남고, 이름을 붙이면 위에 고정됩니다.
+
+![이력 화면](images/history.png)
+
+불러온 토픽 중 지금 없는 것은 선택에 남긴 채 아래에 빨간색으로 표시합니다.
+
+![없는 토픽 표시](images/missing.png)
+
+### 타입별 선택 (`T`)
+
+![타입별 선택](images/types.png)
+
+### 녹화 옵션 (`x`)
+
+![녹화 옵션](images/options.png)
+
 ## 요구 사항
 
 - Python 3, `ros2` 명령(ROS 2 Humble에서 사용)
